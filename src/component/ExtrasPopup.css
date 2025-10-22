@@ -1,0 +1,135 @@
+.extras-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex; justify-content: center; align-items: center;
+  z-index: 9999;
+  backdrop-filter: blur(2px);
+}
+
+.extras-popup {
+  background: #fffdfa;
+  padding: 28px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 8px 32px rgba(191,161,0,0.2);
+  text-align: center;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.extras-title {
+  color: #bfa100;
+  font-weight: 800;
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+.extras-subtitle {
+  color: #444;
+  margin-bottom: 18px;
+  font-size: 1.1rem;
+}
+
+.extras-section {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.extras-section h3 {
+  color: #bfa100;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.extras-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.extra-btn {
+  background: #fff;
+  border: 2px solid #e6c200;
+  color: #bfa100;
+  border-radius: 10px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.25s;
+}
+
+.extra-btn:hover {
+  background: #fff8e1;
+  transform: scale(1.05);
+}
+
+.extra-btn.selected {
+  background: linear-gradient(90deg, #fff8e1, #e6c200);
+  color: white;
+  border-color: #fff8e1;
+}
+
+.extras-total {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.extras-total span {
+  color: #bfa100;
+  font-weight: 800;
+}
+
+.extras-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.cancel-btn, .confirm-btn {
+  flex: 1;
+  padding: 10px 0;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.cancel-btn {
+  background: #fff;
+  border: 2px solid #bbb;
+  color: #777;
+}
+
+.cancel-btn:hover {
+  background: #f6f6f6;
+}
+
+.confirm-btn {
+  background: linear-gradient(90deg, #fff8e1, #e6c200);
+  color: #bfa100;
+  border: 2px solid #e6c200;
+}
+
+.confirm-btn:hover {
+  background: linear-gradient(90deg, #e6c200, #fff8e1);
+  color: white;
+  transform: translateY(-2px);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@media (max-width: 500px) {
+  .extras-popup {
+    padding: 20px;
+  }
+  .extras-title { font-size: 1.4rem; }
+  .extra-btn { font-size: 0.9rem; padding: 5px 10px; }
+}

@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.menu-section {
+  padding: 76px 20px;
+  background: linear-gradient(180deg, #fff, #fff5f8);
+  text-align: center;
+}
+
+.menu-title {
+  font-size: 2.2rem;
+  color: #dd2476;
+  margin-bottom: 30px;
+  font-weight: 800;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.menu-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(255, 83, 83, 0.3);
+}
+
+.menu-img img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover .menu-img img {
+  transform: scale(1.05);
+}
+
+.menu-info {
+  padding: 15px;
+  text-align: left;
+}
+
+.menu-info h3 {
+  margin: 0;
+  color: #333;
+  font-weight: 700;
+}
+
+.menu-desc {
+  font-size: 0.9rem;
+  color: #777;
+  margin: 4px 0 8px;
+}
+
+.menu-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: #dd2476;
+  font-weight: 700;
+}
+
+.add-btn, .deal-btn {
+  width: 100%;
+  padding: 12px 0;
+  background: linear-gradient(90deg, #fff8e1 60%, #e6c200 100%);
+  border: 2px solid #e6c200;
+  color: #bfa100;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 1.08rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(191,161,0,0.10);
+  cursor: pointer;
+  transition: background 0.3s, color 0.2s, border 0.2s, transform 0.18s;
+}
+
+.add-btn:hover, .deal-btn:hover {
+  background: linear-gradient(90deg, #e6c200 0%, #fff8e1 100%);
+  color: #fff;
+  border: 2px solid #fff8e1;
+  transform: translateY(-2px) scale(1.04);
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.5rem;
+  padding: 80px 0;
+  color: #dd2476;
+  font-weight: 600;
+}

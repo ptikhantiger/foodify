@@ -1,0 +1,101 @@
+.foodify-search-page {
+  padding: 60px 20px;
+  background: #fffdfa;
+  min-height: 80vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.foodify-search-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.foodify-search-title {
+  text-align: center;
+  color: #bfa100;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.foodify-search-title span {
+  color: #333;
+}
+
+.foodify-search-empty {
+  text-align: center;
+  color: #888;
+  font-size: 1.1rem;
+}
+
+.foodify-search-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.foodify-search-card {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.foodify-search-card:hover {
+  transform: translateY(-5px);
+}
+
+.foodify-search-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.foodify-search-info {
+  padding: 16px;
+}
+
+.foodify-search-info h3 {
+  color: #333;
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+}
+
+.foodify-search-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.price {
+  color: #bfa100;
+  font-weight: 700;
+}
+
+.btn-outline {
+  background: #fff;
+  border: 2px solid #bfa100;
+  color: #bfa100;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background: #bfa100;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .foodify-search-page {
+    padding: 40px 12px;
+  }
+  .foodify-search-title {
+    font-size: 1.4rem;
+  }
+}

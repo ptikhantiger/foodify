@@ -1,0 +1,252 @@
+/* Home.css - premium luxury UI */
+:root {
+  --gold-1: #d4af37;
+  --gold-2: #b8860b;
+  --muted: #666;
+  --card-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  --max-width: 1200px;
+  --container-padding: 20px;
+  --radius: 14px;
+}
+
+/* Base */
+* {
+  box-sizing: border-box;
+}
+body,
+html,
+#root {
+  height: 100%;
+  margin: 0;
+}
+.home {
+  font-family: "Inter", "Poppins", sans-serif;
+  color: #111;
+  background: #fff;
+}
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+.full-vh {
+  height: 100vh;
+}
+
+/* === HERO === */
+.hero {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+.slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transform: scale(1.05);
+  transition: opacity 1s ease, transform 1.8s ease;
+}
+.slide.active {
+  opacity: 1;
+  transform: scale(1);
+}
+.hero-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.25));
+}
+.hero-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 60px var(--container-padding);
+      width: fit-content;
+margin-top: 150px;
+}
+.hero-intro {
+  max-width: 650px;
+  color: #fff;
+  animation: slideIn 900ms cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+.hero-title {
+  font-size: clamp(30px, 4vw, 48px);
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+.hero-sub {
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 20px;
+}
+.btn {
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+.btn:hover {
+  transform: translateY(-3px);
+}
+.btn-primary {
+  background: linear-gradient(90deg, var(--gold-1), var(--gold-2));
+  color: #111;
+  box-shadow: 0 8px 20px rgba(181, 141, 27, 0.3);
+  
+}
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  margin-left: 10px;
+}
+
+/* === Chef’s Section === */
+.section {
+  padding: 72px 0;
+}
+.section-heading {
+  font-size: clamp(22px, 2.4vw, 30px);
+  font-weight: 700;
+}
+.section-sub {
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+.grid {
+  display: grid;
+  gap: 20px;
+}
+.cards-grid {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+.dish-card {
+  background: #fff;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.dish-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.12);
+}
+.card-media img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.card-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.price {
+  color: var(--gold-2);
+  font-weight: 700;
+}
+
+.btn-outline {
+  border: 1px solid var(--gold-2);
+  background: transparent;
+  color: var(--gold-2);
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.22s ease;
+  margin-left: 10px;
+  
+}
+.btn-outline:hover {
+  background: linear-gradient(90deg, var(--gold-1), var(--gold-2));
+  color: #111;
+}
+
+/* === Daily Deals Premium Style === */
+.section-deals {
+  background: #f9f9f9;
+}
+.deals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 22px;
+}
+.deal-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.1);
+  background: #fff;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.deal-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 40px rgba(212, 175, 55, 0.4);
+}
+.deal-card.premium-glow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  padding: 2px;
+  background: linear-gradient(135deg, var(--gold-1), var(--gold-2));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.deal-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.deal-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.deal-title {
+  font-weight: 700;
+  margin: 0;
+}
+.deal-price {
+  color: var(--gold-2);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+.btn-link {
+  color: #111;
+  text-decoration: none;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background 0.3s ease, color 0.3s ease;
+  margin-left: 10px;
+}
+.btn-link:hover {
+  background: #111;
+  color: #fff;
+}
+
+/* Animations */
+@keyframes slideIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
